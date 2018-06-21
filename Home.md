@@ -1,4 +1,4 @@
-Welcome to the SSOC18 wiki!
+Welcome to the wiki of Shadi's Summer of Code 2018!
 
 
 <span title="Shadi's Summer of Code 2018">SSOC18</span> is an internship event to introduce students to real-world problem solving in fields such as financial engineering and data science, as well as introduce practitioners to fresh talent.
