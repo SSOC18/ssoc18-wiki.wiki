@@ -7,3 +7,18 @@ Welcome to the wiki of Shadi's Summer of Code 2018!
 Useful links
 - [Registration form](#): fill this form to register in the program. You will be assigned a project and will receive a username/password to log in on jupyterhub (check link below)
 - [Jupyterhub](http://ssoc18.teamshadi.net:8000): Log in here with credentials received from the registration to manage your project's code
+
+
+The jupyterhub server will be used so that each student can log in and have her/his set of code. We're mainly going to use python. The following libraries are installed to help us:
+- pandas
+- numpy
+- sklearn
+- keras
+- tensorflow
+- matplotlib
+- seaborn
+- statsmodels
+- h5py
+
+
+If you have any questions or requests, just open a new [github issue](https://github.com/teamshadi/ssoc18/issues)
