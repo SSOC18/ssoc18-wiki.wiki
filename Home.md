@@ -9,7 +9,7 @@ Useful links
 - [Jupyterhub](http://ssoc18.teamshadi.net:8000): Log in here with credentials received from the registration to manage your project's code
 
 
-The jupyterhub server will be used so that each student can log in and have her/his set of code. We're mainly going to use python. The following libraries are installed to help us:
+We will mainly be using the jupyterhub server. It allows each student to log in and have her/his own set of code. Python 3 is installed on the server. The following libraries are also installed to help us:
 - pandas
 - numpy
 - sklearn
