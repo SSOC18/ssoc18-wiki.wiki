@@ -30,21 +30,21 @@ Welcome to the wiki of Shadi's Summer of Code 2018!
 
 ### FAQ
 
-Q1. What are the required attendance working hours? Where is the office to which I'm supposed to check in/out?
+#### Q1. What are the required attendance working hours? Where is the office to which I'm supposed to check in/out?
 
 A1. There are no required working hours. You don't need to come into the office. You can work at your own pace from anywhere you want. Of course, feel free to come into my offices. [Here](https://goo.gl/maps/JkDQf5529iE2) is the google maps pin of the office. The parking lot is around 100 meters before the office along Sayde Street (facing SGBL).
 
 
-Q2. Is this a paid internship?
+#### Q2. Is this a paid internship?
 
 A2. Yes. A stipend will be provided at the end of each of July and August depending on how much you accomplish. Each task assigned will have a `estimated number of hours` attached to it. This is the number of hours that I estimate it would take *me* to finish the task. It's probably going to take you *4x longer* than that to finish the task if you're new to the tech. At the end of the month, you will receive `stipend = estimated number of hours  x  10 USD per hour`. To give you an idea, I expect that an average student working on tasks from 8 to 5 would be able to accomplish around `40 hours` worth of tasks for the whole month, which would evaluate to 400 USD.
 
 
-Q3. When does the internship start and end?
+#### Q3. When does the internship start and end?
 
 A3. It starts on July 1 and ends on August 31
 
 
-Q4. What if I have more questions?
+#### Q4. What if I have more questions?
 
 A4. Submit a new issue [here](https://github.com/teamshadi/ssoc18/issues) and ask away
