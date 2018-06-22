@@ -3,7 +3,7 @@ Welcome to the wiki of Shadi's Summer of Code 2018!
 
 ### Internships are supposed to be fun, educational, and productive.
 
-<span title="Shadi's Summer of Code 2018"><u>SSOC18</u></span> is an internship event run by [me](http://shadiakiki1986.github.io/) to introduce students to real-world problem solving in financial engineering and data science. I shamelessly copied the title from [Google Summer of Code](https://summerofcode.withgoogle.com/).
+<span title="Shadi's Summer of Code 2018"><u>SSOC18</u></span> is an internship event run by [me](http://shadiakiki1986.github.io/) to introduce students to real-world problem solving in *financial engineering and data science*. I shamelessly copied the title from [Google Summer of Code](https://summerofcode.withgoogle.com/).
 
 
 ### If you'd like to participate ...
