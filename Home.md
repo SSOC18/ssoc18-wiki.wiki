@@ -45,11 +45,11 @@ Aside from your decision on whether to work from the office or remotely, meetups
 
 | i | Day | Time | Subject |
 | - | --- | ---- | ------- |
-| t0 | Monday July 2nd | 15:00 - 16:00 | welcome |
-| t0 + 2 weeks | Monday July 16th | 15:00 - 16:00 | just checking if all is ok |
-| t0 + 5 weeks | Monday August 6th | 15:00 - 16:00 | half-way there |
-| t0 + 8 weeks | Monday August 27th | 15:00 - 16:00 | wrapping up |
-| t0 + 9 weeks | Friday August 31st | 15:00 - 16:00 | good bye |
+| t0 | Monday, July 2nd | 15:00 - 16:00 | welcome |
+| t0 + 2 weeks | Monday, July 16th | 15:00 - 16:00 | just checking if all is ok |
+| t0 + 5 weeks | Monday, August 6th | 15:00 - 16:00 | half-way there |
+| t0 + 8 weeks | Monday, August 27th | 15:00 - 16:00 | wrapping up |
+| t0 + 9 weeks | Friday, August 31st | 15:00 - 16:00 | good bye |
 
 ### FAQ
 
