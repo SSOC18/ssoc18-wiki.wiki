@@ -55,7 +55,7 @@ Aside from your decision on whether to work from the office or remotely, meetups
 
 #### Q1. What are the required attendance working hours? Where is the office to which I'm supposed to check in/out?
 
-A1. There are no required working hours. You don't need to come into the office. You can work at your own pace from anywhere you want. Of course, you're also welcome to come into my office and work from here. We have an ok coffee machine :coffee:.
+A1. There are no required working hours. You don't need to come into the office. You can work at your own pace from anywhere you want. Of course, you're also welcome to come into my office and work from here. We have an ok coffee machine :coffee:. Check the address link above
 
 
 #### Q2. Is this a paid internship?
