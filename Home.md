@@ -42,10 +42,14 @@ I shamelessly copied the title idea from [Google Summer of Code](https://summero
 ### Periodic meetups
 
 Aside from your decision on whether to work from the office or remotely, meetups in the office are scheduled at
-- Monday July 2nd .. welcome
-- Monday July 16th .. just checking if all is ok
-- Monday August 6th .. half-way there
-- Friday August 31st .. good bye
+
+| Day | Time | Subject |
+| --- | ---- | ------- |
+| Monday July 2nd | 15:00 - 16:00 | welcome |
+| Monday July 16th | 15:00 - 16:00 | just checking if all is ok |
+| Monday August 6th | 15:00 - 16:00 | half-way there |
+| Monday August 27th | 15:00 - 16:00 | wrapping up |
+| Friday August 31st | 15:00 - 16:00 | good bye |
 
 ### FAQ
 
