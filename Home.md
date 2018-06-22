@@ -42,7 +42,7 @@ A1. There are no required working hours. You don't need to come into the office.
 
 #### Q2. Is this a paid internship?
 
-A2. Yes. A stipend will be provided at the end of each of July and August depending on how much you accomplish. Each task will have an `estimated number of hours` attached to it. This is the number of hours that I estimate it would take *me* to finish the task. It's probably going to take you *4x longer* than that to finish the task if you're new to the tech. At the end of the month, you will receive `stipend = estimated number of hours  x  10 USD per hour`. To give you an idea, I expect that an average student working on tasks from 8 to 5 would be able to accomplish around `40 hours` worth of tasks for the whole month, which would evaluate to 400 USD.
+A2. Yes. A stipend will be provided at the end of each of July and August depending on how much you accomplish. Each task will have an `estimated number of hours` attached to it. This is the number of hours that I estimate it would take *me* to finish the task. It's probably going to take you *4x longer* than that to finish the task if you're new to the tech. At the end of the month, you will receive `stipend = estimated number of hours  x  10 USD per hour`. To give you an idea, I expect that an average student working on tasks Monday-Friday 8 to 5 would be able to accomplish around `40 hours` worth of tasks for the whole month, which would evaluate to 400 USD.
 
 
 #### Q3. When does the internship start and end?
