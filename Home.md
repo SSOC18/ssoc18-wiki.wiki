@@ -37,7 +37,7 @@ I shamelessly copied the title idea from [Google Summer of Code](https://summero
 
 #### Q1. What are the required attendance working hours? Where is the office to which I'm supposed to check in/out?
 
-A1. There are no required working hours. You don't need to come into the office. You can work at your own pace from anywhere you want. Of course, feel free to come into my offices. [Here](https://goo.gl/maps/JkDQf5529iE2) is the google maps pin of the office. The parking lot is around 100 meters before the office along Sayde Street (facing SGBL).
+A1. There are no required working hours. You don't need to come into the office. You can work at your own pace from anywhere you want. Of course, you're also welcome to come into my office and work from here. We have an ok coffee machine :coffee:. [Here](https://goo.gl/maps/JkDQf5529iE2) is the google maps pin of the office. The parking lot is around 100 meters before the office along Sayde Street (facing SGBL).
 
 
 #### Q2. Is this a paid internship?
