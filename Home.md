@@ -43,7 +43,7 @@ I shamelessly copied the title idea from [Google Summer of Code](https://summero
 
 Aside from your decision on whether to work from the office or remotely, meetups in the office are scheduled at
 
-| - | Day | Time | Subject |
+| i | Day | Time | Subject |
 | _ | --- | ---- | ------- |
 | t0 | Monday July 2nd | 15:00 - 16:00 | welcome |
 | t0 + 2 weeks | Monday July 16th | 15:00 - 16:00 | just checking if all is ok |
