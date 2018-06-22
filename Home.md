@@ -33,11 +33,23 @@ I shamelessly copied the title idea from [Google Summer of Code](https://summero
 - [h5py](https://www.h5py.org/)
 
 
+### Address
+
+- [Here](https://goo.gl/maps/JkDQf5529iE2) is the google maps pin of the office.
+- The parking lot is around 100 meters before the office along Sayde Street (facing SGBL)
+
+
+### Periodic meetups
+
+Aside from your decision on whether to work from the office or remotely, meetups in the office are scheduled at
+- Monday July 2nd .. welcome
+
+
 ### FAQ
 
 #### Q1. What are the required attendance working hours? Where is the office to which I'm supposed to check in/out?
 
-A1. There are no required working hours. You don't need to come into the office. You can work at your own pace from anywhere you want. Of course, you're also welcome to come into my office and work from here. We have an ok coffee machine :coffee:. [Here](https://goo.gl/maps/JkDQf5529iE2) is the google maps pin of the office. The parking lot is around 100 meters before the office along Sayde Street (facing SGBL).
+A1. There are no required working hours. You don't need to come into the office. You can work at your own pace from anywhere you want. Of course, you're also welcome to come into my office and work from here. We have an ok coffee machine :coffee:.
 
 
 #### Q2. Is this a paid internship?
@@ -52,4 +64,4 @@ A3. It starts on July 1 and ends on August 31
 
 #### Q4. What if I have more questions?
 
-A4. Submit a new issue [here](https://github.com/teamshadi/ssoc18/issues) and ask away
+A4. Submit a new issue [here](https://github.com/teamshadi/ssoc18/issues) and ask away. We can also agree on a meeting time for you to come into the office and ask.
