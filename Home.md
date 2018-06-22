@@ -43,7 +43,9 @@ I shamelessly copied the title idea from [Google Summer of Code](https://summero
 
 Aside from your decision on whether to work from the office or remotely, meetups in the office are scheduled at
 - Monday July 2nd .. welcome
-
+- Monday July 16th .. just checking if all is ok
+- Monday August 6th .. half-way there
+- Monday August 24th .. good bye
 
 ### FAQ
 
