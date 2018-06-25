@@ -32,15 +32,15 @@ Main programs
 - [postgresql](https://www.postgresql.org/): database server, running on `localhost:5432`
 
 [Python 3](https://www.python.org/) libraries:
-- [pandas](http://pandas.pydata.org/)
-- [numpy](http://www.numpy.org/)
-- [sklearn](http://scikit-learn.org/stable/)
-- [keras](https://keras.io/)
-- [tensorflow](https://www.tensorflow.org/)
-- [matplotlib](https://matplotlib.org/)
-- [seaborn](https://seaborn.pydata.org/)
-- [statsmodels](http://www.statsmodels.org/stable/index.html)
-- [h5py](https://www.h5py.org/)
+- [pandas](http://pandas.pydata.org/): matrix manipulation
+- [numpy](http://www.numpy.org/): more general numerical manipulation
+- [sklearn](http://scikit-learn.org/stable/): simple machine learning
+- [keras](https://keras.io/): deep learning on top of tensorflow
+- [tensorflow](https://www.tensorflow.org/): deep learning
+- [matplotlib](https://matplotlib.org/): plotting
+- [seaborn](https://seaborn.pydata.org/): plotting
+- [statsmodels](http://www.statsmodels.org/stable/index.html): time-series analysis
+- [h5py](https://www.h5py.org/): h5 file format
 
 
 ### Address
