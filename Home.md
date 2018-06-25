@@ -22,8 +22,8 @@ I shamelessly copied the title idea from [Google Summer of Code](https://summero
 ### Jupyterhub server specs
 
 Main programs
-- [Python 3](https://www.python.org/)
-- postgresql (`localhost:5432`)
+- [Python 3](https://www.python.org/): programming language
+- [postgresql](https://www.postgresql.org/): database server, running on `localhost:5432`
 
 [Python 3](https://www.python.org/) libraries:
 - [pandas](http://pandas.pydata.org/)
