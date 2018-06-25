@@ -19,9 +19,13 @@ I shamelessly copied the title idea from [Google Summer of Code](https://summero
 - For each assigned task, communicate back with me on the same github issue that you initially created. Feel free to use it to tell me if you finished the task or if you need help.
 
 
-### The projects will be done using ...
+### Jupyterhub server specs
 
-... [Python 3](https://www.python.org/). The following libraries are also installed to help us:
+Main programs
+- [Python 3](https://www.python.org/)
+- postgresql (`localhost:5432`)
+
+[Python 3](https://www.python.org/) libraries:
 - [pandas](http://pandas.pydata.org/)
 - [numpy](http://www.numpy.org/)
 - [sklearn](http://scikit-learn.org/stable/)
