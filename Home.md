@@ -40,7 +40,7 @@ Main programs
 - [matplotlib](https://matplotlib.org/): plotting
 - [seaborn](https://seaborn.pydata.org/): plotting
 - [statsmodels](http://www.statsmodels.org/stable/index.html): time-series analysis
-- [h5py](https://www.h5py.org/): h5 file format
+- [h5py](https://www.h5py.org/): h5 file format in which keras models are saved. Can be used for other data saving
 
 
 ### Address
