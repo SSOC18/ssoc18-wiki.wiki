@@ -12,6 +12,12 @@
 I shamelessly copied the title idea from [Google Summer of Code](https://summerofcode.withgoogle.com/).
 
 
+## Requirements
+
+In order to achieve a successful milestone in your assigned project in 2 months, a *medium* level of programming is required. If you don't think you have that, and if you're still interested in getting into programming, you could take a few online courses to practice a popular programming language like "python". An example online course on coursera.org is [Python for Everybody Specialization](https://www.coursera.org/specializations/python) (*Gain new insights into your data . Learn to apply data science methods and techniques, and acquire analysis skills*). A more advanced course would be [Applied Data Science with Python Specialization](https://www.coursera.org/specializations/data-science-python) (*Gain new insights into your data . Learn to apply data science methods and techniques, and acquire analysis skills*).
+
+Once you're done, drop me an email and we can pick it up from there.
+
 ### If you'd like to participate ...
 - Sign up on [github.com](https://github.com/)
 - Create [a new issue](https://github.com/teamshadi/ssoc18/issues) on this repository. Answer the questions that show up in the issue template. The issue will be used to give you tasks to accomplish and to get updates from you.
