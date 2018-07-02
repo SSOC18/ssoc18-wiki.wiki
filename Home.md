@@ -30,6 +30,7 @@ Main programs
 
 [Python 3](https://www.python.org/) libraries:
 - [pandas](http://pandas.pydata.org/): matrix manipulation
+- [pandas-datareader](https://pandas-datareader.readthedocs.io/en/latest/): remote data access for pandas
 - [numpy](http://www.numpy.org/): more general numerical manipulation
 - [sklearn](http://scikit-learn.org/stable/): simple machine learning
 - [keras](https://keras.io/): deep learning on top of tensorflow
