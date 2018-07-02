@@ -45,7 +45,7 @@ pdr.get_data_fred('GS10')
 - [seaborn](https://seaborn.pydata.org/): plotting
 - [statsmodels](http://www.statsmodels.org/stable/index.html): time-series analysis
 - [h5py](https://www.h5py.org/): h5 file format in which keras models are saved. Can be used for other data saving
-
+- [quickfix](http://www.quickfixengine.org/)
 
 ### Address
 
