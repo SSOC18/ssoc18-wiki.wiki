@@ -27,6 +27,8 @@ Once you're done, drop me an email and we can pick it up from there.
 Main programs
 - [Python 3](https://www.python.org/): programming language
 - [postgresql](https://www.postgresql.org/): database server, running on `localhost:5432`
+- [tshark]: http://wireshark.org/ console UI
+- [golang]: https://golang.org/
 
 [Python 3](https://www.python.org/) libraries:
 - [pandas 0.23](http://pandas.pydata.org/): matrix manipulation
@@ -48,6 +50,8 @@ pdr.get_data_fred('GS10')
 - [quickfix](http://www.quickfixengine.org/): Fix Engine Library
 - [scrapy](https://doc.scrapy.org): an application framework for crawling web sites and extracting structured data
   - required `sudo apt-get install libssl-dev` and `sudo pip3 install -U service_identity`
+
+
 
 ### Address
 
