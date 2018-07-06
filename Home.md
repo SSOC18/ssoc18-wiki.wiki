@@ -51,7 +51,7 @@ pdr.get_data_fred('GS10')
 - [scrapy](https://doc.scrapy.org): an application framework for crawling web sites and extracting structured data
   - required `sudo apt-get install libssl-dev` and `sudo pip3 install -U service_identity`
 - [flask](http://flask.pocoo.org/): web micro-framework
-
+  - required `sudo apt-get install python3-tk`
 
 ### Address
 
