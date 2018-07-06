@@ -27,8 +27,8 @@ Once you're done, drop me an email and we can pick it up from there.
 Main programs
 - [Python 3](https://www.python.org/): programming language
 - [postgresql](https://www.postgresql.org/): database server, running on `localhost:5432`
-- [tshark]: http://wireshark.org/ console UI
-- [golang]: https://golang.org/
+- [tshark](http://wireshark.org/): console UI
+- [golang](https://golang.org/): programming language
 
 [Python 3](https://www.python.org/) libraries:
 - [pandas 0.23](http://pandas.pydata.org/): matrix manipulation
