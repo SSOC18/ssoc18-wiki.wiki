@@ -52,6 +52,8 @@ pdr.get_data_fred('GS10')
   - required `sudo apt-get install libssl-dev` and `sudo pip3 install -U service_identity`
 - [flask](http://flask.pocoo.org/): web micro-framework
   - required `sudo apt-get install python3-tk`
+- [tradingeconomics](http://docs.tradingeconomics.com/#introduction): exchange rates, stocks, indexes, bonds and commodity prices
+
 
 ### Address
 
