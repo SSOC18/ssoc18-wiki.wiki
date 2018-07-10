@@ -53,7 +53,7 @@ pdr.get_data_fred('GS10')
 - [flask](http://flask.pocoo.org/): web micro-framework
   - required `sudo apt-get install python3-tk`
 - [tradingeconomics](http://docs.tradingeconomics.com/#introduction): exchange rates, stocks, indexes, bonds and commodity prices
-
+- [Django](https://docs.djangoproject.com/)
 
 ### Address
 
