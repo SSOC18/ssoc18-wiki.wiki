@@ -55,6 +55,10 @@ pdr.get_data_fred('GS10')
 - [tradingeconomics](http://docs.tradingeconomics.com/#introduction): exchange rates, stocks, indexes, bonds and commodity prices
 - [Django](https://docs.djangoproject.com/)
 
+The following port numbers are open in the firewall:
+- 5000
+- 5002
+
 ### Address
 
 - [Here](https://goo.gl/maps/JkDQf5529iE2) is the google maps pin of the office.
