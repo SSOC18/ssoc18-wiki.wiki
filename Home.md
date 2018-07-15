@@ -22,42 +22,9 @@ Once you're done, drop me an email and we can pick it up from there.
 - For each assigned task, communicate back with me on the same github issue that you initially created. Feel free to use it to tell me if you finished the task or if you need help.
 
 
-### Jupyterhub server specs
+### Server specs
 
-Main programs
-- [Python 3](https://www.python.org/): programming language
-- [postgresql](https://www.postgresql.org/): database server, running on `localhost:5432`
-- [tshark](http://wireshark.org/): console UI
-- [golang](https://golang.org/): programming language
-
-[Python 3](https://www.python.org/) libraries:
-- [pandas 0.23](http://pandas.pydata.org/): matrix manipulation
-- [pandas-datareader](https://pandas-datareader.readthedocs.io/en/latest/): remote data access for pandas
-  - since incompatible with pandas==0.23, use the below [workaround](https://stackoverflow.com/questions/50394873/import-pandas-datareader-gives-importerror-cannot-import-name-is-list-like#comment87850508_50415484)
-```
-pd.core.common.is_list_like = pd.api.types.is_list_like
-import pandas_datareader as web
-pdr.get_data_fred('GS10')
-```
-- [numpy](http://www.numpy.org/): more general numerical manipulation
-- [sklearn](http://scikit-learn.org/stable/): simple machine learning
-- [keras](https://keras.io/): deep learning on top of tensorflow
-- [tensorflow](https://www.tensorflow.org/): deep learning
-- [matplotlib](https://matplotlib.org/): plotting
-- [seaborn](https://seaborn.pydata.org/): plotting
-- [statsmodels](http://www.statsmodels.org/stable/index.html): time-series analysis
-- [h5py](https://www.h5py.org/): h5 file format in which keras models are saved. Can be used for other data saving
-- [quickfix](http://www.quickfixengine.org/) python library: Fix Engine Library
-- [scrapy](https://doc.scrapy.org): an application framework for crawling web sites and extracting structured data
-  - required `sudo apt-get install libssl-dev` and `sudo pip3 install -U service_identity`
-- [flask](http://flask.pocoo.org/): web micro-framework
-  - required `sudo apt-get install python3-tk`
-- [tradingeconomics](http://docs.tradingeconomics.com/#introduction): exchange rates, stocks, indexes, bonds and commodity prices
-- [Django](https://docs.djangoproject.com/)
-
-The following port numbers are open in the firewall:
-- 5000
-- 5002
+[[Server specs]]
 
 ### Address
 
