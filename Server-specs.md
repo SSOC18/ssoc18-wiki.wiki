@@ -1,4 +1,3 @@
-
 ### Jupyterhub server specs
 
 Main programs
@@ -35,3 +34,12 @@ pdr.get_data_fred('GS10')
 The following port numbers are open in the firewall:
 - 5000
 - 5002
+
+
+### MS Windows server specs
+
+- python3
+- [pipenv](https://github.com/pypa/pipenv): python environment management
+- Interactive Brokers TWS
+- IB TWS API (python included)
+  - `C:\TWS API\src\examples\python`
