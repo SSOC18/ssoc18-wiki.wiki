@@ -5,6 +5,7 @@ Main programs
 - [postgresql](https://www.postgresql.org/): database server, running on `localhost:5432`
 - [tshark](http://wireshark.org/): console UI
 - [golang](https://golang.org/): programming language
+- [rabbitmq](https://www.rabbitmq.com/)
 
 [Python 3](https://www.python.org/) libraries:
 - [pandas 0.23](http://pandas.pydata.org/): matrix manipulation
