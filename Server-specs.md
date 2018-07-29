@@ -34,6 +34,7 @@ pdr.get_data_fred('GS10')
 
 The following port numbers are open in the firewall:
 - 5000
+- 5001
 - 5002
 
 
