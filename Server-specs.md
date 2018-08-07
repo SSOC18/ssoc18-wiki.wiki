@@ -33,6 +33,8 @@ pdr.get_data_fred('GS10')
 - [Django](https://docs.djangoproject.com/)
 
 The following port numbers are open in the firewall:
+- 22: ssh
+- [80](http://ssoc18.teamshadi.net:80): nginx
 - [5000](http://ssoc18.teamshadi.net:5000): ...
 - [5002](http://ssoc18.teamshadi.net:5002): Fatme / flask app / reconciler
 - [5004](http://ssoc18.teamshadi.net:5004): ...
