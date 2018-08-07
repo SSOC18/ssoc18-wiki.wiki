@@ -33,9 +33,11 @@ pdr.get_data_fred('GS10')
 - [Django](https://docs.djangoproject.com/)
 
 The following port numbers are open in the firewall:
-- 5000
-- 5002
-- 5004
+- [5000](http://ssoc18.teamshadi.net:5000): ...
+- [5002](http://ssoc18.teamshadi.net:5002): Fatme / flask app / reconciler
+- [5004](http://ssoc18.teamshadi.net:5004): ...
+- [5005](http://ssoc18.teamshadi.net:5005): MickMek / django app / ...
+- [8000](http://ssoc18.teamshadi.net:8000): used for serving jupyterhub
 
 
 ### MS Windows server specs
