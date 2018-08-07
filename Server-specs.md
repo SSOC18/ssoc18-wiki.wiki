@@ -1,3 +1,7 @@
+### Hardware
+
+AWS t2.2xlarge
+
 ### Jupyterhub server specs
 
 Main programs
