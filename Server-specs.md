@@ -41,11 +41,12 @@ pdr.get_data_fred('GS10')
 The following port numbers are open in the firewall:
 - 22: ssh
 - [80](http://ssoc18.teamshadi.net:80): nginx
+- [4321](http://ssoc18.teamshadi.net:4321): [adminMongo](https://github.com/mrvautin/adminMongo) (password-protected)
 - [5000](http://ssoc18.teamshadi.net:5000): ...
 - [5002](http://ssoc18.teamshadi.net:5002): Fatme / flask app / reconciler
 - [5004](http://ssoc18.teamshadi.net:5004): ...
 - [5005](http://ssoc18.teamshadi.net:5005): MickMek / django app / ...
-- [8000](http://ssoc18.teamshadi.net:8000): used for serving jupyterhub
+- [8000](http://ssoc18.teamshadi.net:8000): used for serving jupyterhub (password-protected)
 
 
 ### MS Windows server specs
