@@ -9,7 +9,8 @@ Main programs
 - [postgresql](https://www.postgresql.org/): database server, running on `localhost:5432`
 - [tshark](http://wireshark.org/): console UI
 - [golang](https://golang.org/): programming language
-- [rabbitmq](https://www.rabbitmq.com/)
+- [rabbitmq](https://www.rabbitmq.com/): message broker
+- [mongodb](https://www.mongodb.com/): NoSQL database
 
 [Python 3](https://www.python.org/) libraries:
 - [pandas 0.23](http://pandas.pydata.org/): matrix manipulation
@@ -35,6 +36,7 @@ pdr.get_data_fred('GS10')
   - required `sudo apt-get install python3-tk`
 - [tradingeconomics](http://docs.tradingeconomics.com/#introduction): exchange rates, stocks, indexes, bonds and commodity prices
 - [Django](https://docs.djangoproject.com/)
+- ... (type `pip3 freeze` in the terminal for a full list)
 
 The following port numbers are open in the firewall:
 - 22: ssh
