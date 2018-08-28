@@ -5,8 +5,9 @@
 
 <span title="Shadi's Summer of Code 2018"><u>SSOC18</u></span> is an internship event run by [me](http://shadiakiki1986.github.io/) to introduce students to real-world problem solving in data science
 
-
 I shamelessly copied the title idea from [Google Summer of Code](https://summerofcode.withgoogle.com/).
+
+All source code is published at https://github.com/SSOC18/
 
 
 ## Requirements
