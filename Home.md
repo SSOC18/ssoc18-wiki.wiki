@@ -64,4 +64,4 @@ A3. It starts on July 1 and ends on August 31
 
 #### Q4. What if I have more questions?
 
-A4. Submit a new issue [here](https://github.com/teamshadi/ssoc18/issues) and ask away. We can also agree on a meeting time for you to come into the office and ask.
+A4. Submit a new issue [here](https://github.com/SSOC18/ssoc18-wiki/issues) and ask away. We can also agree on a meeting time for you to come into the office and ask.
