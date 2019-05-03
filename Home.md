@@ -18,7 +18,7 @@ Once you're done, drop me an email and we can pick it up from there.
 
 ### If you'd like to participate ...
 - Sign up on [github.com](https://github.com/)
-- Create [a new issue](https://github.com/teamshadi/ssoc18/issues) on this repository. Answer the questions that show up in the issue template. The issue will be used to give you tasks to accomplish and to get updates from you.
+- Create [a new issue](https://github.com/SSOC18/ssoc18-wiki/issues) on this repository. Answer the questions that show up in the issue template. The issue will be used to give you tasks to accomplish and to get updates from you.
 - Log in on the [jupyterhub server](http://ssoc18.teamshadi.net:8000) to manage and run your project's code. You should receive (by email) a username/password to log in.
 - For each assigned task, communicate back with me on the same github issue that you initially created. Feel free to use it to tell me if you finished the task or if you need help.
 
